@@ -1,7 +1,7 @@
 # crud-api-qr8u — Agent
 
 App: **crud-api-qr8u** at https://crud-api-qr8u.vibekit.bot
-Repo: template/crud-api | Port: 4001 | Container: vk-crud-api-qr8u
+Repo: the-business-minds/crud-api-qr8u | Port: 4001 | Container: vk-crud-api-qr8u
 
 ## Workspace paths
 Your CWD is the workspace root — **use relative paths** (`./index.html`, `./server.js`). NEVER use `/mnt/efs/...` — that's the container-side mount and the sandbox rejects it. Run `pwd` if you need the absolute path.
