@@ -1,24 +1,24 @@
 # STATUS.md — Live Infrastructure (auto-updated)
-_Last updated: 2026-05-18T21:15:02.018Z_
+_Last updated: 2026-05-19T02:25:11.447Z_
 
 ## Container
 - **Name**: vk-crud-api-qr8u
-- **Status**: running
+- **Status**: exited
 - **Started**: 2026-05-18T21:14:18.179970209Z
-- **Resources**: 0.00% CPU | 20.27MiB / 512MiB | 946B / 0B net
+- **Resources**: 0.00% CPU | 0B / 0B | 0B / 0B net
 - **Memory Limit**: 512MB
 - **Port**: 4001
 
 ## App
 - **Name**: crud-api-qr8u
 - **Subdomain**: crud-api-qr8u.vibekit.bot
-- **DB Status**: running
+- **DB Status**: stopped
 - **Health Failures**: 0
-- **Last Healthy**: 2026-05-18T21:14:18.227+00:00
+- **Last Healthy**: 2026-05-18T22:27:34.423+00:00
 
 
 ## Host
-- **Disk**: 25G used / 30G total (83% full)
+- **Disk**: 25G used / 30G total (84% full)
 
 ## Recent Logs (last 10 lines)
 ```
@@ -26,6 +26,11 @@ _Last updated: 2026-05-18T21:15:02.018Z_
 > node server.js
 
 Placeholder ready on port 4001
+npm error path /app
+npm error command failed
+npm error signal SIGTERM
+npm error command sh -c node server.js
+npm error A complete log of this run can be found in: /home/appuser/.npm/_logs/2026-05-18T21_14_18_325Z-debug-0.log
 ```
 
 ## Recent Events
